@@ -1,9 +1,6 @@
 [submodule "extern/Vulkan-Headers"]
 	path = extern/Vulkan-Headers
 	url = https://github.com/KhronosGroup/Vulkan-Headers.git
-[submodule "extern/volk"]
-	path = extern/volk
-	url = https://github.com/zeux/volk.git
 [submodule "extern/SDL"]
 	path = extern/SDL
 	url = https://github.com/libsdl-org/SDL.git
@@ -13,3 +10,6 @@
 [submodule "extern/stb"]
 	path = extern/stb
 	url = https://github.com/nothings/stb.git
+[submodule "extern/SDL_shadercross"]
+	path = extern/SDL_shadercross
+	url = https://github.com/libsdl-org/SDL_shadercross

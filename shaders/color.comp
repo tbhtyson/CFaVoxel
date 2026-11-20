@@ -1,0 +1,10 @@
+#version 450
+// We dispatch a single 1x1x1 workgroup, so one invocation runs.
+layout(local_size_x = 1) in;
+
+// Compute READ-WRITE storage buffers live in set 1.
+layout(set = 1, binding = 0) buffer ColorBuf { vec4 c; } cb;
+
+void main() {
+    cb.c = vec4(1.0, 0.4, 0.2, 1.0);   // the color the triangle will display
+}
