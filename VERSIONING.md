@@ -4,7 +4,7 @@ QuadriVer is a versioning system composed of 4 segments:
 2. Major
 3. Minor
 4. Patch
-arranged in order, seperated by dots. When a Version number changes, the ones after it **don't** roll over to zero. This differentiates between 5-day old unstable pieces of garbage (e.g. 57.1.2.3.4) and stable, battle tested programs (e.g. 1.57.39.5972).
+arranged in order, separated by dots. When a Version number changes, the ones after it **don't** roll over to zero. This differentiates between 5-day old unstable pieces of garbage (e.g. 57.1.2.3.4) and stable, battle tested programs (e.g. 1.57.39.5972).
 ## When to increment?
 See this helpful chart:
 ```mermaid
