@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "extern/SDL/CMakeFiles/SDL3-static.dir/src/core/windows/SDL_gameinput.cpp.obj",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

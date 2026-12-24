@@ -4,6 +4,6 @@
 #ifndef SPIRV_CROSS_GIT_VERSION_H_
 #define SPIRV_CROSS_GIT_VERSION_H_
 
-#define SPIRV_CROSS_GIT_REVISION "Git commit: vulkan-sdk-1.4.350.0 Timestamp: 2026-12-14T23:26:28"
+#define SPIRV_CROSS_GIT_REVISION "Git commit: vulkan-sdk-1.4.350.0 Timestamp: 2026-12-22T15:14:06"
 
 #endif

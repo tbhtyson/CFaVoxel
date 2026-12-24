@@ -7,12 +7,10 @@
 #include "tri.vert.h"   /* defines tri_vert_spv[]   */
 #include <SDL3/SDL.h>
 #include <SDL3_shadercross/SDL_shadercross.h>
-#include <stdio.h>
-#include <stdlib.h>
 
 /* SPIR-V is just bytes; read a whole file into memory. */
 
-int main(void) {
+int main(int argc, char *argv[]) {
   /* 1. Bring up SDL, shadercross, a window, and a GPU device. ------------ */
   SDL_Init(SDL_INIT_VIDEO);
   SDL_ShaderCross_Init(); /* load the shader-cross helpers */

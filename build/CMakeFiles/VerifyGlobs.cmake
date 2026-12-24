@@ -3314,7 +3314,7 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   file(TOUCH_NOCREATE "/home/ticecason750/Projects/cfavoxel/build/CMakeFiles/cmake.verify_globs")
 endif()
 
-# SHADER_SRCS at CMakeLists.txt:47 (file)
+# SHADER_SRCS at CMakeLists.txt:54 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/home/ticecason750/Projects/cfavoxel/shaders/*.comp")
 set(OLD_GLOB
   "/home/ticecason750/Projects/cfavoxel/shaders/color.comp"
@@ -3340,7 +3340,7 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   file(TOUCH_NOCREATE "/home/ticecason750/Projects/cfavoxel/build/CMakeFiles/cmake.verify_globs")
 endif()
 
-# SHADER_SRCS at CMakeLists.txt:47 (file)
+# SHADER_SRCS at CMakeLists.txt:54 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/home/ticecason750/Projects/cfavoxel/shaders/*.frag")
 set(OLD_GLOB
   "/home/ticecason750/Projects/cfavoxel/shaders/tri.frag"
@@ -3366,7 +3366,7 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   file(TOUCH_NOCREATE "/home/ticecason750/Projects/cfavoxel/build/CMakeFiles/cmake.verify_globs")
 endif()
 
-# SHADER_SRCS at CMakeLists.txt:47 (file)
+# SHADER_SRCS at CMakeLists.txt:54 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "/home/ticecason750/Projects/cfavoxel/shaders/*.vert")
 set(OLD_GLOB
   "/home/ticecason750/Projects/cfavoxel/shaders/tri.vert"

@@ -1,0 +1,65 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Release",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/ticecason750/Projects/cfavoxel/build-windows/extern/SDL",
+	"dir-cur-src" : "/home/ticecason750/Projects/cfavoxel/extern/SDL",
+	"dir-top-bld" : "/home/ticecason750/Projects/cfavoxel/build-windows",
+	"dir-top-src" : "/home/ticecason750/Projects/cfavoxel",
+	"exports" : 
+	[
+		{
+			"cxx-module-info-dir" : "",
+			"destination" : "/home/ticecason750/Projects/cfavoxel/build-windows/extern/SDL",
+			"export-name" : "SDL3-static",
+			"export-prefix" : "/home/ticecason750/Projects/cfavoxel/build-windows/extern/SDL",
+			"filesystem-export-name" : "SDL3-static",
+			"install" : false,
+			"namespace" : "SDL3::"
+		}
+	],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"extern/SDL/include-config-release/build_config",
+		"extern/SDL/include-revision",
+		"/home/ticecason750/Projects/cfavoxel/extern/SDL/include",
+		"/home/ticecason750/Projects/cfavoxel/extern/SDL/src",
+		"/home/ticecason750/Projects/cfavoxel/extern/SDL/src/core/windows/gameinput"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/ticecason750/Projects/cfavoxel/build-windows/extern/SDL/CMakeFiles/SDL3-static.dir",
+	"sources" : 
+	{
+		"extern/SDL/CMakeFiles/SDL3-static.dir/src/core/windows/SDL_gameinput.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/ticecason750/Projects/cfavoxel/extern/SDL/src/core/windows/SDL_gameinput.cpp"
+		},
+		"extern/SDL/CMakeFiles/SDL3-static.dir/src/core/windows/gameinput/gameinput.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/ticecason750/Projects/cfavoxel/extern/SDL/src/core/windows/gameinput/gameinput.cpp"
+		},
+		"extern/SDL/CMakeFiles/SDL3-static.dir/src/core/windows/pch_cpp.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/ticecason750/Projects/cfavoxel/extern/SDL/src/core/windows/pch_cpp.cpp"
+		},
+		"extern/SDL/CMakeFiles/SDL3-static.dir/src/joystick/gdk/SDL_gameinputjoystick.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/ticecason750/Projects/cfavoxel/extern/SDL/src/joystick/gdk/SDL_gameinputjoystick.cpp"
+		},
+		"extern/SDL/CMakeFiles/SDL3-static.dir/src/video/windows/SDL_windowsgameinput.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/ticecason750/Projects/cfavoxel/extern/SDL/src/video/windows/SDL_windowsgameinput.cpp"
+		}
+	}
+}

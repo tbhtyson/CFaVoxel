@@ -1,7 +1,7 @@
 [
 {
   "directory": "/home/ticecason750/Projects/cfavoxel/build",
-  "command": "/usr/bin/cc -I/home/ticecason750/Projects/cfavoxel/build/shaders_gen -I/home/ticecason750/Projects/cfavoxel/build/extern/SDL/include-revision -I/home/ticecason750/Projects/cfavoxel/extern/SDL/include -I/home/ticecason750/Projects/cfavoxel/extern/SDL_shadercross/include -I/home/ticecason750/Projects/cfavoxel/extern/cglm/include -I/home/ticecason750/Projects/cfavoxel/extern/stb -g -std=gnu11 -o CMakeFiles/cfavoxel.dir/src/main.c.o -c /home/ticecason750/Projects/cfavoxel/src/main.c",
+  "command": "/usr/bin/cc -I/home/ticecason750/Projects/cfavoxel/build/shaders_gen -I/home/ticecason750/Projects/cfavoxel/build/extern/SDL/include-revision -I/home/ticecason750/Projects/cfavoxel/extern/SDL/include -I/home/ticecason750/Projects/cfavoxel/extern/SDL_shadercross/include -I/home/ticecason750/Projects/cfavoxel/extern/cglm/include -I/home/ticecason750/Projects/cfavoxel/extern/stb -I/home/ticecason750/Projects/cfavoxel/extern/SDL_net/include -g -std=gnu11 -fPIE -o CMakeFiles/cfavoxel.dir/src/main.c.o -c /home/ticecason750/Projects/cfavoxel/src/main.c",
   "file": "/home/ticecason750/Projects/cfavoxel/src/main.c",
   "output": "/home/ticecason750/Projects/cfavoxel/build/CMakeFiles/cfavoxel.dir/src/main.c.o"
 },
@@ -4504,5 +4504,11 @@
   "command": "/usr/bin/cc -DCGLM_EXPORTS -I/home/ticecason750/Projects/cfavoxel/extern/cglm/include -I/home/ticecason750/Projects/cfavoxel/extern/cglm/src -g -std=gnu11 -Wall -Wextra -Wpedantic -Wconversion -o extern/cglm/CMakeFiles/cglm.dir/src/clipspace/project_zo.c.o -c /home/ticecason750/Projects/cfavoxel/extern/cglm/src/clipspace/project_zo.c",
   "file": "/home/ticecason750/Projects/cfavoxel/extern/cglm/src/clipspace/project_zo.c",
   "output": "/home/ticecason750/Projects/cfavoxel/build/extern/cglm/CMakeFiles/cglm.dir/src/clipspace/project_zo.c.o"
+},
+{
+  "directory": "/home/ticecason750/Projects/cfavoxel/build",
+  "command": "/usr/bin/cc -DBUILD_SDL -DHAVE_GETIFADDRS -DSDL_BUILD_MAJOR_VERSION=3 -DSDL_BUILD_MICRO_VERSION=0 -DSDL_BUILD_MINOR_VERSION=3 -I/home/ticecason750/Projects/cfavoxel/extern/SDL_net/include -I/home/ticecason750/Projects/cfavoxel/build/extern/SDL/include-revision -I/home/ticecason750/Projects/cfavoxel/extern/SDL/include -g -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wno-unused-parameter -o extern/SDL_net/CMakeFiles/SDL3_net-static.dir/src/SDL_net.c.o -c /home/ticecason750/Projects/cfavoxel/extern/SDL_net/src/SDL_net.c",
+  "file": "/home/ticecason750/Projects/cfavoxel/extern/SDL_net/src/SDL_net.c",
+  "output": "/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/SDL3_net-static.dir/src/SDL_net.c.o"
 }
 ]

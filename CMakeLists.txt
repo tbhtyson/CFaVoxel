@@ -35,6 +35,13 @@ add_subdirectory(extern/cglm)
 add_library(stb INTERFACE)
 target_include_directories(stb INTERFACE extern/stb)
 
+# 6. SDL3_net (UDP datagram plumbing under MTP — AI_ROADMAP.md step 1.5 / A.8)
+#    BUILD_SHARED_LIBS force is directory-safe here: every other subproject
+#    above has already been added, matching our SDL_STATIC preference.
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(SDLNET_SAMPLES OFF CACHE BOOL "" FORCE)
+add_subdirectory(extern/SDL_net)
+
 # Main executable
 file(GLOB_RECURSE PROJECT_SOURCES "src/*.c" "src/*.cpp")
 add_executable(cfavoxel ${PROJECT_SOURCES})
@@ -74,6 +81,7 @@ target_link_libraries(cfavoxel PRIVATE
     SDL3_shadercross::SDL3_shadercross
     cglm
     stb
+    SDL3_net::SDL3_net
 )
 
 # Platform-specific linking

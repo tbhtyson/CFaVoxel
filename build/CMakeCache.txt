@@ -23,6 +23,9 @@ ALSA_LIBRARY:FILEPATH=/usr/lib64/libasound.so
 //Path to a library.
 ASOUND_LIB:FILEPATH=/usr/lib64/libasound.so
 
+//Build the library as a shared library
+BUILD_SHARED_LIBS:BOOL=OFF
+
 //Value Computed by CMake
 CFaVoxel_BINARY_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/build
 
@@ -54,7 +57,7 @@ CMAKE_AR:FILEPATH=/usr/bin/ar
 CMAKE_BUILD_TYPE:STRING=Debug
 
 //CXX compiler
-CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+CMAKE_CXX_COMPILER:STRING=/usr/bin/c++
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -80,7 +83,7 @@ CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
 CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
 
 //C compiler
-CMAKE_C_COMPILER:FILEPATH=/usr/bin/cc
+CMAKE_C_COMPILER:STRING=/usr/bin/cc
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -217,6 +220,9 @@ CMAKE_OBJCOPY:FILEPATH=/usr/bin/objcopy
 
 //Path to a program.
 CMAKE_OBJDUMP:FILEPATH=/usr/bin/objdump
+
+//Build static libraries with -fPIC
+CMAKE_POSITION_INDEPENDENT_CODE:BOOL=ON
 
 //Value Computed by CMake
 CMAKE_PROJECT_COMPAT_VERSION:STATIC=
@@ -527,6 +533,15 @@ SDL3_IS_TOP_LEVEL:STATIC=OFF
 SDL3_SOURCE_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/extern/SDL
 
 //Value Computed by CMake
+SDL3_net_BINARY_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net
+
+//Value Computed by CMake
+SDL3_net_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+SDL3_net_SOURCE_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/extern/SDL_net
+
+//Value Computed by CMake
 SDL3_shadercross_BINARY_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/build/extern/SDL_shadercross
 
 //Value Computed by CMake
@@ -534,6 +549,18 @@ SDL3_shadercross_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
 SDL3_shadercross_SOURCE_DIR:STATIC=/home/ticecason750/Projects/cfavoxel/extern/SDL_shadercross
+
+//Enable SDL3_net install target
+SDLNET_INSTALL:BOOL=OFF
+
+//Build the SDL3_net sample program(s)
+SDLNET_SAMPLES:BOOL=OFF
+
+//Build a stub library that does nothing
+SDLNET_STUB_ONLY:BOOL=OFF
+
+//Treat warnings as errors
+SDLNET_WERROR:BOOL=OFF
 
 //Build command line executable
 SDLSHADERCROSS_CLI:BOOL=OFF
@@ -1620,7 +1647,7 @@ CMAKE_CACHE_MAJOR_VERSION:INTERNAL=4
 //Minor version of cmake used to create the current loaded cache
 CMAKE_CACHE_MINOR_VERSION:INTERNAL=3
 //Patch version of cmake used to create the current loaded cache
-CMAKE_CACHE_PATCH_VERSION:INTERNAL=5
+CMAKE_CACHE_PATCH_VERSION:INTERNAL=6
 //Path to CMake executable.
 CMAKE_COMMAND:INTERNAL=/usr/bin/cmake
 //Path to cpack program executable.
@@ -1755,7 +1782,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=36
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=37
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -1961,6 +1988,8 @@ HAVE_GETAUXVAL:INTERNAL=1
 HAVE_GETEXECPATH:INTERNAL=
 //Have symbol gethostname
 HAVE_GETHOSTNAME:INTERNAL=1
+//Test HAVE_GETIFADDRS
+HAVE_GETIFADDRS:INTERNAL=1
 //Have symbol getpagesize
 HAVE_GETPAGESIZE:INTERNAL=1
 //Have symbol getresgid
@@ -2371,6 +2400,8 @@ LIBURING_liburing-ffi_INCLUDEDIR:INTERNAL=
 LIBURING_liburing-ffi_LIBDIR:INTERNAL=
 LIBURING_liburing-ffi_PREFIX:INTERNAL=
 LIBURING_liburing-ffi_VERSION:INTERNAL=
+//Test LINKER_SUPPORTS_VERSION_SCRIPT
+LINKER_SUPPORTS_VERSION_SCRIPT:INTERNAL=1
 //Test LINKER_SUPPORTS_WL_NO_UNDEFINED
 LINKER_SUPPORTS_WL_NO_UNDEFINED:INTERNAL=1
 //ADVANCED property for variable: OPENGL_EGL_INCLUDE_DIR

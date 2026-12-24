@@ -13,3 +13,6 @@
 [submodule "extern/SDL_shadercross"]
 	path = extern/SDL_shadercross
 	url = https://github.com/libsdl-org/SDL_shadercross
+[submodule "extern/SDL_net"]
+	path = extern/SDL_net
+	url = https://github.com/libsdl-org/SDL_net.git

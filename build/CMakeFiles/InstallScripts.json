@@ -36,7 +36,8 @@
 		"/home/ticecason750/Projects/cfavoxel/build/extern/SDL_shadercross/external/SPIRV-Tools/test/fuzzers/cmake_install.cmake",
 		"/home/ticecason750/Projects/cfavoxel/build/extern/SDL_shadercross/external/SPIRV-Tools/examples/cmake_install.cmake",
 		"/home/ticecason750/Projects/cfavoxel/build/extern/SDL_shadercross/external/SPIRV-Tools/examples/cpp-interface/cmake_install.cmake",
-		"/home/ticecason750/Projects/cfavoxel/build/extern/cglm/cmake_install.cmake"
+		"/home/ticecason750/Projects/cfavoxel/build/extern/cglm/cmake_install.cmake",
+		"/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

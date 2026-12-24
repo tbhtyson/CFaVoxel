@@ -326,3 +326,12 @@
 /home/ticecason750/Projects/cfavoxel/build/extern/cglm/CMakeFiles/install.dir
 /home/ticecason750/Projects/cfavoxel/build/extern/cglm/CMakeFiles/install/local.dir
 /home/ticecason750/Projects/cfavoxel/build/extern/cglm/CMakeFiles/install/strip.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/SDL3_net-static.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/package.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/package_source.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/edit_cache.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/rebuild_cache.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/list_install_components.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/install.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/install/local.dir
+/home/ticecason750/Projects/cfavoxel/build/extern/SDL_net/CMakeFiles/install/strip.dir
